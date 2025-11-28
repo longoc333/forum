@@ -1,0 +1,7 @@
+{
+  "name": "LSVN-GT Forum",
+  "description": "A GTA San Andreas Roleplay community forum with customizable themes and AI-powered admin support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
